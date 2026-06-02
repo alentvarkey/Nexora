@@ -15,6 +15,8 @@ def show():
     skill_score = "Nil"
     overall_readiness = "Nil"
 
+    progress_value = 0
+
     # If database has scores, use latest one
     if scores:
 
@@ -28,10 +30,13 @@ def show():
                 latest_score.replace("/100", "")
             )
 
-            interview_score = score_num
-            skill_score = score_num
+            interview_score = f"{score_num}/100"
+
+            skill_score = f"{score_num}/100"
 
             overall_readiness = f"{score_num}%"
+
+            progress_value = score_num
 
         except:
             pass
@@ -62,13 +67,28 @@ def show():
             overall_readiness
         )
 
+    # Progress and status
     if overall_readiness != "Nil":
 
-        st.progress(score_num)
+        st.progress(progress_value)
 
-        st.success(
-            "You are placement-ready with minor improvements."
-        )
+        if progress_value >= 80:
+
+            st.success(
+                "You are placement-ready with minor improvements."
+            )
+
+        elif progress_value >= 50:
+
+            st.warning(
+                "You are making progress, but a few areas need focused work."
+            )
+
+        else:
+
+            st.error(
+                "You need more preparation before placement readiness."
+            )
 
     else:
 
