@@ -5,7 +5,7 @@ import chromadb
 from pypdf import PdfReader
 
 from ai.embeddings import embed_query, embed_texts
-from ai.gemini_service import ask_gemini
+from ai.groq_service import ask_groq
 
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -124,7 +124,7 @@ Question:
 {question}
 """
 
-    answer = ask_gemini(prompt)
+    answer = ask_groq(prompt)
 
     return {
         "answer": answer,

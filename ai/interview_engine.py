@@ -1,6 +1,4 @@
-import json
-
-from ai.gemini_service import ask_gemini
+from ai.groq_service import ask_groq, parse_json_response
 
 
 def generate_interview_question(
@@ -51,7 +49,7 @@ Previous questions:
 {previous}
 """
 
-    response = ask_gemini(prompt, response_mime_type="application/json")
+    response = ask_groq(prompt, response_mime_type="application/json")
     return _parse_question_response(response, difficulty)
 
 
@@ -96,7 +94,7 @@ Candidate answer:
 {answer}
 """
 
-    response = ask_gemini(prompt, response_mime_type="application/json")
+    response = ask_groq(prompt, response_mime_type="application/json")
     return _parse_evaluation_response(response)
 
 
@@ -117,7 +115,7 @@ def _parse_question_response(response: str, difficulty: str) -> dict:
         "topic": "",
         "difficulty": difficulty,
         "expected_points": [],
-        "summary": "Gemini returned a question response that could not be parsed.",
+        "summary": "Groq returned a question response that could not be parsed.",
     }
     return _parse_json_response(response, fallback)
 
@@ -125,35 +123,9 @@ def _parse_question_response(response: str, difficulty: str) -> dict:
 def _parse_evaluation_response(response: str) -> dict:
     return _parse_json_response(
         response,
-        _empty_evaluation("Gemini returned an evaluation that could not be parsed.")
+        _empty_evaluation("Groq returned an evaluation that could not be parsed.")
     )
 
 
 def _parse_json_response(response: str, fallback: dict) -> dict:
-    cleaned = response.strip()
-
-    if cleaned.startswith("```json"):
-        cleaned = cleaned.removeprefix("```json").removesuffix("```").strip()
-    elif cleaned.startswith("```"):
-        cleaned = cleaned.removeprefix("```").removesuffix("```").strip()
-
-    for candidate in [cleaned, _extract_json_object(cleaned)]:
-        if not candidate:
-            continue
-
-        try:
-            return json.loads(candidate)
-        except json.JSONDecodeError:
-            continue
-
-    return fallback
-
-
-def _extract_json_object(text: str) -> str:
-    start = text.find("{")
-    end = text.rfind("}")
-
-    if start == -1 or end == -1 or end <= start:
-        return ""
-
-    return text[start:end + 1]
+    return parse_json_response(response, fallback)

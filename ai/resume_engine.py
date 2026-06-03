@@ -1,8 +1,6 @@
-import json
-
 from pypdf import PdfReader
 
-from ai.gemini_service import ask_gemini
+from ai.groq_service import ask_groq, parse_json_response
 
 
 def extract_resume_text(uploaded_file) -> str:
@@ -54,7 +52,7 @@ Resume:
 {resume_text}
 """
 
-    response = ask_gemini(prompt)
+    response = ask_groq(prompt, response_mime_type="application/json")
     return _parse_json_response(response)
 
 
@@ -64,22 +62,15 @@ def analyze_resume_file(uploaded_file) -> dict:
 
 
 def _parse_json_response(response: str) -> dict:
-    cleaned = response.strip()
-
-    if cleaned.startswith("```json"):
-        cleaned = cleaned.removeprefix("```json").removesuffix("```").strip()
-    elif cleaned.startswith("```"):
-        cleaned = cleaned.removeprefix("```").removesuffix("```").strip()
-
-    try:
-        return json.loads(cleaned)
-    except json.JSONDecodeError:
-        return {
+    return parse_json_response(
+        response,
+        {
             "score": 0,
             "strengths": [],
-            "improvements": ["Gemini returned a response that could not be parsed as JSON."],
+            "improvements": ["Groq returned a response that could not be parsed as JSON."],
             "missing_skills": [],
             "ats_keywords": [],
             "project_suggestions": [],
             "summary": response.strip(),
-        }
+        },
+    )

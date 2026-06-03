@@ -1,6 +1,4 @@
-import json
-
-from ai.gemini_service import ask_gemini
+from ai.groq_service import ask_groq, parse_json_response
 
 
 def analyze_skill_gap(role: str, current_skills: str) -> dict:
@@ -44,7 +42,7 @@ Current skills:
 {current_skills}
 """
 
-    response = ask_gemini(prompt)
+    response = ask_groq(prompt, response_mime_type="application/json")
     return _parse_json_response(response)
 
 
@@ -61,18 +59,8 @@ def _empty_result(message: str) -> dict:
 
 
 def _parse_json_response(response: str) -> dict:
-    cleaned = response.strip()
-
-    if cleaned.startswith("```json"):
-        cleaned = cleaned.removeprefix("```json").removesuffix("```").strip()
-    elif cleaned.startswith("```"):
-        cleaned = cleaned.removeprefix("```").removesuffix("```").strip()
-
-    try:
-        return json.loads(cleaned)
-    except json.JSONDecodeError:
-        result = _empty_result(
-            "Gemini returned a response that could not be parsed as JSON."
-        )
-        result["summary"] = response.strip()
-        return result
+    result = _empty_result(
+        "Groq returned a response that could not be parsed as JSON."
+    )
+    result["summary"] = response.strip()
+    return parse_json_response(response, result)
