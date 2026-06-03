@@ -1,0 +1,27 @@
+Machine Learning enables systems to learn from data.
+
+Supervised learning uses labeled datasets.
+
+Unsupervised learning works with unlabeled data.
+
+Regression predicts continuous values.
+
+Classification predicts categories or classes.
+
+Decision Trees are popular machine learning algorithms.
+
+Random Forest combines multiple decision trees.
+
+Neural Networks are inspired by the human brain.
+
+Training data is used to train machine learning models.
+
+Testing data evaluates model performance.
+
+Overfitting happens when a model memorizes training data.
+
+Feature engineering improves machine learning accuracy.
+
+Scikit-learn is a popular Python machine learning library.
+
+TensorFlow and PyTorch are deep learning frameworks.

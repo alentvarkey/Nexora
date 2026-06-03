@@ -1,0 +1,9 @@
+Python is a high-level programming language.
+
+Lists are mutable collections in Python.
+
+Tuples are immutable collections.
+
+Functions are defined using the def keyword.
+
+Python supports object-oriented programming.

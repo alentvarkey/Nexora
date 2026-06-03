@@ -1,6 +1,6 @@
 import streamlit as st
 
-from backend.database import get_resume_scores
+from backend.dashboard_service import get_resume_scores
 
 def show():
 

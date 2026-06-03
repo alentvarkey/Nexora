@@ -1,0 +1,9 @@
+DBMS stands for Database Management System.
+
+SQL is used to manage relational databases.
+
+Primary keys uniquely identify records.
+
+Normalization reduces data redundancy.
+
+Joins combine rows from multiple tables.

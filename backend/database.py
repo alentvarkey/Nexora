@@ -1,6 +1,8 @@
+import os
 import sqlite3
 
-# Connect database
+os.makedirs("data", exist_ok=True)
+
 conn = sqlite3.connect(
     "data/nexora.db",
     check_same_thread=False
@@ -52,11 +54,3 @@ def save_resume_score(
 
     conn.commit()
 
-# Fetch all resume scores
-def get_resume_scores():
-
-    cursor.execute(
-        "SELECT * FROM resume_scores"
-    )
-
-    return cursor.fetchall()

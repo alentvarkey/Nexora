@@ -1,12 +1,9 @@
 import os
-
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 
-
 load_dotenv()
-
 
 def get_client():
     api_key = os.getenv("GEMINI_API_KEY")
@@ -24,7 +21,9 @@ def ask_gemini(
     model: str = "gemini-2.5-flash",
     response_mime_type: str | None = None,
 ) -> str:
+
     client = get_client()
+
     config = None
 
     if response_mime_type:
@@ -37,4 +36,5 @@ def ask_gemini(
         contents=prompt,
         config=config,
     )
+
     return response.text or ""

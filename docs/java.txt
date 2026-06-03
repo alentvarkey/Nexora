@@ -1,0 +1,23 @@
+Java is an object-oriented programming language.
+
+JVM stands for Java Virtual Machine.
+
+JDK includes tools for Java development.
+
+Classes and objects are fundamental concepts in Java.
+
+Inheritance allows one class to acquire properties of another class.
+
+Polymorphism allows methods to behave differently based on objects.
+
+Encapsulation hides internal implementation details.
+
+Abstraction focuses on essential features.
+
+Exception handling is done using try, catch, and finally blocks.
+
+Collections in Java include ArrayList, HashMap, and HashSet.
+
+Multithreading allows concurrent execution of tasks.
+
+Spring Boot is widely used for Java backend development.
