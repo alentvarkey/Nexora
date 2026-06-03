@@ -7,3 +7,427 @@ Tuples are immutable collections.
 Functions are defined using the def keyword.
 
 Python supports object-oriented programming.
+Python Programming
+
+Python is a high-level, interpreted programming language known for its simplicity and readability.
+
+Python is widely used in:
+- Web development
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Automation
+- Cybersecurity
+- Software development
+
+Features of Python
+
+- Easy to learn
+- Simple syntax
+- Open source
+- Platform independent
+- Dynamically typed
+- Object-oriented
+- Large community support
+
+History of Python
+
+Python was created by Guido van Rossum and released in 1991.
+
+Python Syntax
+
+Python uses indentation instead of braces.
+
+Example:
+
+print("Hello World")
+
+Variables in Python
+
+Variables store data values.
+
+Example:
+
+name = "Neha"
+age = 20
+salary = 25000.50
+
+Data Types in Python
+
+1. int
+Integer values
+
+2. float
+Decimal values
+
+3. str
+String values
+
+4. bool
+True or False
+
+5. list
+Ordered mutable collection
+
+6. tuple
+Ordered immutable collection
+
+7. set
+Unordered unique values
+
+8. dict
+Key-value pairs
+
+Example:
+
+student = {
+    "name": "Neha",
+    "age": 20
+}
+
+Type Conversion
+
+Examples:
+
+x = int("10")
+y = float(5)
+
+Operators in Python
+
+1. Arithmetic Operators
++ - * / % // **
+
+2. Comparison Operators
+== != > < >= <=
+
+3. Logical Operators
+and or not
+
+4. Assignment Operators
+= += -= *=
+
+Conditional Statements
+
+if Statement:
+
+age = 20
+
+if age >= 18:
+    print("Eligible")
+
+if-else Statement:
+
+if mark >= 50:
+    print("Pass")
+else:
+    print("Fail")
+
+Loops in Python
+
+1. for Loop
+
+for i in range(5):
+    print(i)
+
+2. while Loop
+
+count = 0
+
+while count < 5:
+    print(count)
+    count += 1
+
+Functions in Python
+
+Functions are defined using def keyword.
+
+Example:
+
+def add(a, b):
+    return a + b
+
+result = add(2, 3)
+
+Lambda Functions
+
+Small anonymous functions.
+
+Example:
+
+square = lambda x: x * x
+
+Lists in Python
+
+Lists are mutable collections.
+
+Example:
+
+nums = [1, 2, 3]
+
+nums.append(4)
+
+Common list methods:
+- append()
+- remove()
+- pop()
+- sort()
+
+Tuples
+
+Tuples are immutable collections.
+
+Example:
+
+colors = ("red", "blue")
+
+Sets
+
+Sets store unique values.
+
+Example:
+
+nums = {1, 2, 3}
+
+Dictionaries
+
+Store data in key-value pairs.
+
+Example:
+
+student = {
+    "name": "Neha",
+    "age": 20
+}
+
+Object-Oriented Programming (OOP)
+
+Main concepts:
+- Class
+- Object
+- Inheritance
+- Polymorphism
+- Encapsulation
+- Abstraction
+
+Class Example
+
+class Student:
+
+    def __init__(self, name):
+        self.name = name
+
+    def display(self):
+        print(self.name)
+
+s = Student("Neha")
+s.display()
+
+Inheritance Example
+
+class Animal:
+    def sound(self):
+        print("Animal sound")
+
+class Dog(Animal):
+    def bark(self):
+        print("Bark")
+
+File Handling
+
+Python can read and write files.
+
+Write File:
+
+with open("sample.txt", "w") as f:
+    f.write("Hello")
+
+Read File:
+
+with open("sample.txt", "r") as f:
+    print(f.read())
+
+Exception Handling
+
+Used to handle runtime errors.
+
+Example:
+
+try:
+    x = 10 / 0
+except Exception as e:
+    print(e)
+
+Modules in Python
+
+Modules contain reusable code.
+
+Example:
+
+import math
+
+print(math.sqrt(25))
+
+Popular Python Libraries
+
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- TensorFlow
+- PyTorch
+- Streamlit
+- OpenCV
+
+NumPy
+
+Used for numerical computing.
+
+Pandas
+
+Used for data analysis and manipulation.
+
+Matplotlib
+
+Used for data visualization.
+
+Streamlit
+
+Used to create AI and data science web apps.
+
+Web Development in Python
+
+Popular frameworks:
+- Django
+- Flask
+- FastAPI
+
+Machine Learning with Python
+
+Popular ML libraries:
+- Scikit-learn
+- TensorFlow
+- PyTorch
+
+Python for AI
+
+Python is the most popular language for AI development because of:
+- Simplicity
+- Huge libraries
+- Community support
+
+Database Connectivity
+
+Python can connect to databases using:
+- sqlite3
+- MySQL connector
+- SQLAlchemy
+
+SQLite Example
+
+import sqlite3
+
+conn = sqlite3.connect("test.db")
+
+Multithreading
+
+Python supports threading for concurrent execution.
+
+Example:
+
+import threading
+
+thread = threading.Thread(target=function_name)
+
+Python Virtual Environment
+
+Used to isolate project dependencies.
+
+Commands:
+
+python -m venv venv
+
+Activate:
+venv\Scripts\activate
+
+PIP
+
+PIP is Python’s package manager.
+
+Install package:
+
+pip install numpy
+
+Advantages of Python
+
+- Beginner friendly
+- Huge ecosystem
+- Fast development
+- Cross-platform
+- Strong AI support
+
+Disadvantages of Python
+
+- Slower execution speed
+- Higher memory usage
+- Not ideal for mobile development
+
+Applications of Python
+
+- AI systems
+- Web applications
+- Automation scripts
+- Data analytics
+- Cybersecurity tools
+- Chatbots
+
+Python Interview Questions
+
+1. What is Python?
+
+2. Difference between list and tuple.
+
+3. What is a dictionary?
+
+4. Explain OOP concepts.
+
+5. What are lambda functions?
+
+6. Difference between append() and extend().
+
+7. What is exception handling?
+
+8. Explain Python virtual environment.
+
+9. What is PIP?
+
+10. Difference between Python and Java.
+
+Mini Project Ideas
+
+1. AI Resume Analyzer
+2. Weather App
+3. Chatbot
+4. Expense Tracker
+5. Face Detection System
+6. Password Generator
+7. File Organizer
+8. RAG-based AI Assistant
+
+Popular Python IDEs
+
+- VS Code
+- PyCharm
+- Jupyter Notebook
+- Spyder
+
+Future of Python
+
+Python is widely used in:
+- Artificial Intelligence
+- Machine Learning
+- Cloud Computing
+- Automation
+- Cybersecurity
+- Data Science
+
+Python developers are highly demanded worldwide.

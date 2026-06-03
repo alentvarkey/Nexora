@@ -7,3 +7,272 @@ Infrastructure as a Service provides virtual machines and storage.
 Platform as a Service provides development environments.
 
 Software as a Service delivers software through browsers.
+Cloud Computing
+
+Cloud Computing is the delivery of computing services over the internet.
+
+It provides:
+- Storage
+- Servers
+- Databases
+- Networking
+- Software
+- Analytics
+- Artificial Intelligence services
+
+Instead of owning physical hardware, users can access resources online.
+
+Characteristics of Cloud Computing
+
+1. On-demand self-service
+Users can access resources whenever needed.
+
+2. Broad network access
+Services are accessible through the internet.
+
+3. Resource pooling
+Resources are shared among multiple users.
+
+4. Rapid elasticity
+Resources can scale up or down quickly.
+
+5. Measured service
+Users pay based on usage.
+
+Types of Cloud Deployment Models
+
+1. Public Cloud
+Services are provided over the public internet.
+Examples:
+- AWS
+- Microsoft Azure
+- Google Cloud
+
+2. Private Cloud
+Cloud infrastructure used by a single organization.
+
+3. Hybrid Cloud
+Combination of public and private cloud.
+
+4. Community Cloud
+Shared by organizations with similar requirements.
+
+Cloud Service Models
+
+1. IaaS (Infrastructure as a Service)
+
+Provides:
+- Virtual machines
+- Storage
+- Networking
+
+Examples:
+- Amazon EC2
+- Google Compute Engine
+
+Advantages:
+- Flexible
+- Scalable
+- Cost-effective
+
+2. PaaS (Platform as a Service)
+
+Provides:
+- Development platforms
+- Runtime environments
+- Databases
+
+Examples:
+- Google App Engine
+- Heroku
+
+Advantages:
+- Faster development
+- Reduced infrastructure management
+
+3. SaaS (Software as a Service)
+
+Provides ready-to-use software over the internet.
+
+Examples:
+- Gmail
+- Google Docs
+- Microsoft 365
+
+Advantages:
+- Easy access
+- No installation required
+
+Major Cloud Providers
+
+1. Amazon Web Services (AWS)
+Popular services:
+- EC2
+- S3
+- Lambda
+- RDS
+
+2. Microsoft Azure
+Popular services:
+- Azure Virtual Machines
+- Azure Functions
+- Azure SQL Database
+
+3. Google Cloud Platform (GCP)
+Popular services:
+- Compute Engine
+- BigQuery
+- Cloud Storage
+
+Virtualization
+
+Virtualization allows multiple virtual machines to run on one physical machine.
+
+Benefits:
+- Better resource utilization
+- Reduced cost
+- Scalability
+
+Containers
+
+Containers package applications with dependencies.
+
+Popular container technologies:
+- Docker
+- Kubernetes
+
+Docker
+
+Docker is a platform for creating and managing containers.
+
+Benefits:
+- Lightweight
+- Portable
+- Fast deployment
+
+Kubernetes
+
+Kubernetes is a container orchestration platform.
+
+Functions:
+- Auto scaling
+- Load balancing
+- Container management
+
+Cloud Storage
+
+Cloud storage allows storing files online.
+
+Types:
+- Object storage
+- Block storage
+- File storage
+
+Examples:
+- Amazon S3
+- Google Cloud Storage
+
+Serverless Computing
+
+Serverless allows running code without managing servers.
+
+Examples:
+- AWS Lambda
+- Azure Functions
+
+Advantages:
+- Automatic scaling
+- Reduced operational cost
+
+Cloud Security
+
+Important cloud security concepts:
+- Encryption
+- Identity management
+- Access control
+- Firewalls
+- Multi-factor authentication
+
+Benefits of Cloud Computing
+
+- Cost savings
+- Scalability
+- High availability
+- Disaster recovery
+- Remote access
+- Faster deployment
+
+Disadvantages of Cloud Computing
+
+- Internet dependency
+- Security concerns
+- Downtime risks
+- Limited control in public cloud
+
+Applications of Cloud Computing
+
+- Web hosting
+- Data backup
+- AI and Machine Learning
+- Video streaming
+- Online collaboration
+- Mobile app development
+
+DevOps and Cloud
+
+Cloud platforms support DevOps practices.
+
+Popular DevOps tools:
+- Jenkins
+- Docker
+- Kubernetes
+- GitHub Actions
+
+Cloud Computing Interview Questions
+
+1. What is cloud computing?
+
+2. Difference between IaaS, PaaS, and SaaS.
+
+3. What is virtualization?
+
+4. What is Docker?
+
+5. What is Kubernetes?
+
+6. Difference between public and private cloud.
+
+7. What is serverless computing?
+
+8. Explain cloud scalability.
+
+9. What is load balancing?
+
+10. What are the advantages of cloud computing?
+
+Mini Project Ideas
+
+1. Cloud-based file storage system
+2. DevOps CI/CD pipeline
+3. Dockerized web application
+4. Kubernetes deployment project
+5. Cloud monitoring dashboard
+6. AWS-based chatbot deployment
+
+Cloud Certifications
+
+- AWS Certified Cloud Practitioner
+- Microsoft Azure Fundamentals
+- Google Associate Cloud Engineer
+
+Future of Cloud Computing
+
+Cloud computing is rapidly growing in:
+- AI systems
+- Big data
+- IoT
+- Enterprise applications
+- Cybersecurity
+- Automation
+
+Cloud engineers are in high demand worldwide.

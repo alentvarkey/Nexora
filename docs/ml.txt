@@ -25,3 +25,387 @@ Feature engineering improves machine learning accuracy.
 Scikit-learn is a popular Python machine learning library.
 
 TensorFlow and PyTorch are deep learning frameworks.
+Machine Learning (ML)
+
+Machine Learning is a branch of Artificial Intelligence that enables systems to learn from data without being explicitly programmed.
+
+ML systems improve performance by learning patterns from data.
+
+Applications of Machine Learning
+
+- Recommendation systems
+- Fraud detection
+- Image recognition
+- Speech recognition
+- Medical diagnosis
+- Self-driving cars
+- Chatbots
+- Predictive analytics
+
+Types of Machine Learning
+
+1. Supervised Learning
+
+Uses labeled data for training.
+
+Examples:
+- Classification
+- Regression
+
+Popular algorithms:
+- Linear Regression
+- Logistic Regression
+- Decision Trees
+- Random Forest
+- Support Vector Machine
+
+2. Unsupervised Learning
+
+Uses unlabeled data.
+
+Purpose:
+- Find hidden patterns
+- Group similar data
+
+Algorithms:
+- K-Means Clustering
+- Hierarchical Clustering
+- PCA
+
+3. Reinforcement Learning
+
+Agent learns using rewards and penalties.
+
+Applications:
+- Robotics
+- Game AI
+- Self-driving systems
+
+Machine Learning Workflow
+
+1. Data Collection
+2. Data Cleaning
+3. Feature Engineering
+4. Model Selection
+5. Model Training
+6. Model Evaluation
+7. Deployment
+
+Dataset
+
+A dataset is a collection of data used for training and testing models.
+
+Types:
+- Training Dataset
+- Testing Dataset
+- Validation Dataset
+
+Features and Labels
+
+Features:
+Input variables.
+
+Labels:
+Output or target variables.
+
+Example:
+House price prediction
+
+Features:
+- Area
+- Number of rooms
+
+Label:
+- House price
+
+Common ML Algorithms
+
+1. Linear Regression
+
+Used for predicting continuous values.
+
+Example:
+Predicting house prices.
+
+2. Logistic Regression
+
+Used for classification problems.
+
+Example:
+Spam email detection.
+
+3. Decision Tree
+
+Tree-based algorithm used for classification and regression.
+
+4. Random Forest
+
+Combination of multiple decision trees.
+
+Advantages:
+- Better accuracy
+- Reduced overfitting
+
+5. Support Vector Machine (SVM)
+
+Used for classification tasks.
+
+6. K-Means Clustering
+
+Groups similar data into clusters.
+
+7. Neural Networks
+
+Inspired by the human brain.
+
+Used in:
+- Deep learning
+- Image recognition
+- NLP
+
+Deep Learning
+
+Deep Learning is a subset of machine learning using neural networks with many layers.
+
+Popular architectures:
+- CNN
+- RNN
+- Transformers
+
+CNN (Convolutional Neural Network)
+
+Used mainly for image processing.
+
+Applications:
+- Face recognition
+- Medical imaging
+
+RNN (Recurrent Neural Network)
+
+Used for sequential data.
+
+Applications:
+- Language translation
+- Speech recognition
+
+Transformers
+
+Used in modern AI systems and LLMs.
+
+Examples:
+- GPT
+- Gemini
+- BERT
+
+Overfitting and Underfitting
+
+Overfitting:
+Model memorizes training data and performs poorly on new data.
+
+Underfitting:
+Model fails to learn patterns properly.
+
+Bias and Variance
+
+Bias:
+Error due to overly simple model.
+
+Variance:
+Error due to model sensitivity.
+
+Evaluation Metrics
+
+For Classification:
+- Accuracy
+- Precision
+- Recall
+- F1-score
+
+For Regression:
+- Mean Squared Error
+- RMSE
+- R² Score
+
+Confusion Matrix
+
+Used to evaluate classification models.
+
+Contains:
+- True Positive
+- False Positive
+- True Negative
+- False Negative
+
+Feature Engineering
+
+Process of selecting and transforming features to improve performance.
+
+Techniques:
+- Scaling
+- Encoding
+- Feature selection
+
+Data Preprocessing
+
+Important preprocessing steps:
+- Handling missing values
+- Removing duplicates
+- Data normalization
+- Standardization
+
+Natural Language Processing (NLP)
+
+NLP allows machines to understand human language.
+
+Applications:
+- Chatbots
+- Sentiment analysis
+- Language translation
+
+Computer Vision
+
+Computer Vision helps machines understand images and videos.
+
+Applications:
+- Object detection
+- Face recognition
+- OCR
+
+Generative AI
+
+Generative AI creates new content such as:
+- Text
+- Images
+- Code
+- Videos
+
+Examples:
+- ChatGPT
+- Gemini
+- Claude
+
+Large Language Models (LLMs)
+
+LLMs are trained on massive text datasets.
+
+Examples:
+- GPT
+- Llama
+- Gemini
+- Mistral
+
+Embeddings
+
+Embeddings convert text into numerical vectors.
+
+Used for:
+- Semantic search
+- Recommendation systems
+- RAG systems
+
+RAG (Retrieval-Augmented Generation)
+
+Combines:
+- Information retrieval
+- Language models
+
+Advantages:
+- Better accuracy
+- Reduced hallucination
+- External knowledge support
+
+Popular Python Libraries for ML
+
+- NumPy
+- Pandas
+- Scikit-learn
+- TensorFlow
+- PyTorch
+- Matplotlib
+- Seaborn
+- OpenCV
+
+Scikit-learn
+
+Popular ML library for:
+- Classification
+- Regression
+- Clustering
+
+TensorFlow
+
+Deep learning framework developed by Google.
+
+PyTorch
+
+Deep learning framework widely used in research and AI applications.
+
+Model Deployment
+
+Deploying trained models into real-world applications.
+
+Tools:
+- Flask
+- FastAPI
+- Streamlit
+- Docker
+
+Advantages of Machine Learning
+
+- Automation
+- Faster predictions
+- Better decision making
+- Pattern recognition
+- Scalability
+
+Disadvantages of Machine Learning
+
+- Requires large datasets
+- Computationally expensive
+- Bias issues
+- Difficult model interpretation
+
+Machine Learning Interview Questions
+
+1. What is machine learning?
+
+2. Difference between AI, ML, and Deep Learning.
+
+3. What is supervised learning?
+
+4. What is overfitting?
+
+5. Difference between classification and regression.
+
+6. Explain Random Forest.
+
+7. What is feature engineering?
+
+8. What is cross validation?
+
+9. Difference between TensorFlow and PyTorch.
+
+10. What is RAG?
+
+Mini Project Ideas
+
+1. House Price Prediction
+2. Fake News Detection
+3. Resume Analyzer
+4. Chatbot using RAG
+5. Sentiment Analysis System
+6. Face Detection System
+7. Student Performance Predictor
+8. AI Recommendation System
+
+Future of Machine Learning
+
+Machine Learning is transforming:
+- Healthcare
+- Finance
+- Education
+- Transportation
+- Cybersecurity
+- Software engineering
+
+ML engineers and AI engineers are among the fastest growing careers worldwide.

@@ -7,3 +7,248 @@ Deep Learning uses neural networks with many layers.
 Natural Language Processing helps machines understand human language.
 
 Computer Vision allows machines to interpret images and videos.
+Artificial Intelligence (AI)
+
+Artificial Intelligence is the simulation of human intelligence in machines.
+
+AI systems can perform tasks such as:
+- Learning
+- Reasoning
+- Problem solving
+- Decision making
+- Language understanding
+
+Types of AI
+
+1. Narrow AI
+Narrow AI is designed for specific tasks.
+Examples:
+- Chatbots
+- Recommendation systems
+- Voice assistants
+
+2. General AI
+General AI refers to machines with human-level intelligence capable of performing any intellectual task.
+
+3. Super AI
+Super AI is a hypothetical intelligence surpassing human intelligence.
+
+Branches of AI
+
+1. Machine Learning
+Allows systems to learn from data.
+
+2. Deep Learning
+Uses neural networks with many layers.
+
+3. Natural Language Processing (NLP)
+Helps computers understand and generate human language.
+
+4. Computer Vision
+Allows machines to understand images and videos.
+
+5. Robotics
+Combines AI with machines for automation.
+
+Machine Learning Concepts
+
+Supervised Learning:
+Uses labeled data.
+
+Unsupervised Learning:
+Finds patterns in unlabeled data.
+
+Reinforcement Learning:
+Learns using rewards and penalties.
+
+Common AI Algorithms
+
+- Linear Regression
+- Logistic Regression
+- Decision Trees
+- Random Forest
+- K-Means Clustering
+- Support Vector Machine
+- Neural Networks
+
+Deep Learning
+
+Deep Learning is a subset of machine learning.
+
+It uses Artificial Neural Networks.
+
+Popular architectures:
+- CNN (Convolutional Neural Network)
+- RNN (Recurrent Neural Network)
+- Transformer Models
+
+Applications of AI
+
+- Healthcare
+- Self-driving cars
+- Fraud detection
+- Recommendation systems
+- Smart assistants
+- Chatbots
+- Cybersecurity
+- Education
+
+Generative AI
+
+Generative AI creates new content such as:
+- Text
+- Images
+- Music
+- Videos
+- Code
+
+Examples:
+- ChatGPT
+- Gemini
+- Claude
+- Midjourney
+
+Large Language Models (LLMs)
+
+LLMs are trained on massive text datasets.
+
+Examples:
+- GPT
+- Llama
+- Gemini
+- Mistral
+
+RAG (Retrieval-Augmented Generation)
+
+RAG combines:
+- Information retrieval
+- Large language models
+
+Benefits:
+- Reduces hallucination
+- Uses external knowledge
+- Improves accuracy
+
+Embeddings
+
+Embeddings convert text into numerical vectors.
+
+Used for:
+- Semantic search
+- Recommendation systems
+- Vector databases
+
+Vector Databases
+
+Store embeddings for fast retrieval.
+
+Examples:
+- ChromaDB
+- Pinecone
+- FAISS
+- Weaviate
+
+LangChain
+
+LangChain helps developers build AI applications using LLMs.
+
+Features:
+- Chains
+- Agents
+- Memory
+- Retrieval systems
+
+LlamaIndex
+
+LlamaIndex connects LLMs with external documents and data sources.
+
+Prompt Engineering
+
+Prompt engineering is the process of designing effective prompts for AI systems.
+
+Good prompts improve:
+- Accuracy
+- Relevance
+- Output quality
+
+AI Ethics
+
+Important concerns:
+- Bias
+- Privacy
+- Fairness
+- Transparency
+- Security
+
+Advantages of AI
+
+- Automation
+- Faster decision making
+- Increased productivity
+- Data analysis
+- 24/7 availability
+
+Disadvantages of AI
+
+- High development cost
+- Job displacement
+- Bias in models
+- Privacy concerns
+- Security risks
+
+Interview Questions
+
+1. What is Artificial Intelligence?
+
+2. Difference between AI, ML, and Deep Learning.
+
+3. What is supervised learning?
+
+4. What are neural networks?
+
+5. What is overfitting?
+
+6. Explain RAG architecture.
+
+7. What are embeddings?
+
+8. Difference between CNN and RNN.
+
+9. What is prompt engineering?
+
+10. What are transformers?
+
+Mini Project Ideas
+
+1. AI Resume Analyzer
+2. AI Interview Bot
+3. AI Study Assistant
+4. AI Chatbot using RAG
+5. AI-Based Recommendation System
+6. Fake News Detection
+7. Sentiment Analysis System
+8. AI Image Caption Generator
+
+Python Libraries for AI
+
+- TensorFlow
+- PyTorch
+- Scikit-learn
+- Transformers
+- LangChain
+- LlamaIndex
+- OpenCV
+- Pandas
+- NumPy
+
+Future of AI
+
+AI is expected to transform:
+- Education
+- Healthcare
+- Transportation
+- Finance
+- Entertainment
+- Software development
+
+AI engineers and prompt engineers are among the fastest growing careers.

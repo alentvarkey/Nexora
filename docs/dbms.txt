@@ -7,3 +7,313 @@ Primary keys uniquely identify records.
 Normalization reduces data redundancy.
 
 Joins combine rows from multiple tables.
+Database Management System (DBMS)
+
+DBMS stands for Database Management System.
+
+A DBMS is software used to store, manage, retrieve, and organize data efficiently.
+
+Examples of DBMS:
+- MySQL
+- PostgreSQL
+- Oracle
+- SQL Server
+- MongoDB
+
+Why DBMS is Important
+
+- Reduces data redundancy
+- Improves data consistency
+- Provides security
+- Enables efficient data retrieval
+- Supports multi-user access
+
+Types of Databases
+
+1. Relational Database
+Stores data in tables.
+Examples:
+- MySQL
+- PostgreSQL
+
+2. NoSQL Database
+Stores unstructured or semi-structured data.
+Examples:
+- MongoDB
+- Cassandra
+
+3. Hierarchical Database
+Data organized in tree structure.
+
+4. Network Database
+Data connected through multiple relationships.
+
+Basic DBMS Terminology
+
+1. Table
+Collection of rows and columns.
+
+2. Row (Tuple)
+Single record in a table.
+
+3. Column (Attribute)
+Represents a property of data.
+
+4. Schema
+Structure/design of database.
+
+5. Instance
+Actual data stored in database.
+
+Keys in DBMS
+
+1. Primary Key
+Uniquely identifies each record.
+
+Example:
+Student_ID
+
+2. Foreign Key
+Connects two tables.
+
+3. Candidate Key
+Possible unique keys.
+
+4. Composite Key
+Combination of multiple columns.
+
+SQL (Structured Query Language)
+
+SQL is used to interact with databases.
+
+Types of SQL Commands
+
+1. DDL (Data Definition Language)
+- CREATE
+- ALTER
+- DROP
+
+2. DML (Data Manipulation Language)
+- INSERT
+- UPDATE
+- DELETE
+
+3. DQL (Data Query Language)
+- SELECT
+
+4. DCL (Data Control Language)
+- GRANT
+- REVOKE
+
+5. TCL (Transaction Control Language)
+- COMMIT
+- ROLLBACK
+
+SQL Examples
+
+Create Table:
+
+CREATE TABLE students (
+    id INT PRIMARY KEY,
+    name VARCHAR(50),
+    age INT
+);
+
+Insert Data:
+
+INSERT INTO students VALUES (1, 'Neha', 20);
+
+Select Data:
+
+SELECT * FROM students;
+
+Update Data:
+
+UPDATE students
+SET age = 21
+WHERE id = 1;
+
+Delete Data:
+
+DELETE FROM students
+WHERE id = 1;
+
+Normalization
+
+Normalization reduces data redundancy and improves consistency.
+
+Normal Forms:
+- 1NF
+- 2NF
+- 3NF
+- BCNF
+
+Advantages:
+- Efficient storage
+- Reduced duplication
+- Better organization
+
+Joins in SQL
+
+1. INNER JOIN
+Returns matching rows.
+
+2. LEFT JOIN
+Returns all rows from left table.
+
+3. RIGHT JOIN
+Returns all rows from right table.
+
+4. FULL JOIN
+Returns all matching and non-matching rows.
+
+Transactions
+
+A transaction is a sequence of database operations.
+
+ACID Properties
+
+1. Atomicity
+Transaction is fully completed or fully rolled back.
+
+2. Consistency
+Database remains valid.
+
+3. Isolation
+Transactions do not interfere with each other.
+
+4. Durability
+Changes remain permanent.
+
+Indexes
+
+Indexes improve query performance.
+
+Advantages:
+- Faster searching
+- Improved retrieval speed
+
+Disadvantages:
+- Extra storage
+- Slower inserts/updates
+
+Views
+
+A view is a virtual table created from SQL queries.
+
+Advantages:
+- Security
+- Simplified queries
+
+Stored Procedures
+
+Stored procedures are precompiled SQL statements.
+
+Advantages:
+- Reusability
+- Better performance
+
+Triggers
+
+Triggers automatically execute when events occur.
+
+Example:
+- Before insert
+- After update
+
+DBMS vs File System
+
+DBMS:
+- Secure
+- Multi-user support
+- Reduces redundancy
+
+File System:
+- Less secure
+- Higher redundancy
+- Difficult data management
+
+NoSQL Databases
+
+NoSQL databases handle:
+- Big data
+- Flexible schemas
+- High scalability
+
+Types:
+- Document databases
+- Key-value databases
+- Graph databases
+
+MongoDB
+
+MongoDB is a popular NoSQL database.
+
+Features:
+- JSON-like documents
+- Flexible schema
+- Scalability
+
+Database Security
+
+Important concepts:
+- Authentication
+- Authorization
+- Encryption
+- Backup and recovery
+
+Applications of DBMS
+
+- Banking systems
+- E-commerce
+- Hospital management
+- College management
+- Airline reservation systems
+
+DBMS Interview Questions
+
+1. What is DBMS?
+
+2. Difference between DBMS and RDBMS.
+
+3. What is normalization?
+
+4. Explain ACID properties.
+
+5. Difference between primary key and foreign key.
+
+6. What are joins?
+
+7. What is indexing?
+
+8. Difference between SQL and NoSQL.
+
+9. What is a transaction?
+
+10. What is a trigger?
+
+Mini Project Ideas
+
+1. Student Management System
+2. Library Management System
+3. Hospital Database System
+4. Online Banking Database
+5. Inventory Management System
+6. Employee Payroll System
+
+Popular DBMS Tools
+
+- MySQL Workbench
+- pgAdmin
+- MongoDB Compass
+- Oracle SQL Developer
+
+Future of Databases
+
+Modern databases support:
+- Cloud integration
+- Big data analytics
+- AI applications
+- Real-time processing
+
+Database administrators and data engineers are highly demanded professionals.

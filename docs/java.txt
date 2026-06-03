@@ -21,3 +21,402 @@ Collections in Java include ArrayList, HashMap, and HashSet.
 Multithreading allows concurrent execution of tasks.
 
 Spring Boot is widely used for Java backend development.
+Java Programming
+
+Java is a high-level, object-oriented programming language developed by Sun Microsystems.
+
+Java is platform-independent because of the Java Virtual Machine (JVM).
+
+Main Features of Java
+
+- Object-Oriented
+- Platform Independent
+- Secure
+- Robust
+- Multithreaded
+- Portable
+- Distributed
+- High Performance
+
+Java Components
+
+1. JVM (Java Virtual Machine)
+Runs Java bytecode.
+
+2. JRE (Java Runtime Environment)
+Provides libraries and JVM to run Java applications.
+
+3. JDK (Java Development Kit)
+Contains tools needed for Java development.
+
+Basic Java Program
+
+public class Hello {
+    public static void main(String[] args) {
+        System.out.println("Hello World");
+    }
+}
+
+Explanation:
+- class defines blueprint
+- main() is entry point
+- System.out.println() prints output
+
+Variables in Java
+
+Variables store data values.
+
+Example:
+
+int age = 20;
+String name = "Neha";
+double salary = 25000.50;
+
+Data Types
+
+Primitive Data Types:
+- int
+- float
+- double
+- char
+- boolean
+- byte
+- short
+- long
+
+Non-Primitive Data Types:
+- String
+- Arrays
+- Classes
+- Interfaces
+
+Operators in Java
+
+1. Arithmetic Operators
++ - * / %
+
+2. Relational Operators
+== != > < >= <=
+
+3. Logical Operators
+&& || !
+
+4. Assignment Operators
+= += -= *=
+
+Conditional Statements
+
+if Statement:
+
+if(age > 18){
+    System.out.println("Eligible");
+}
+
+if-else Statement:
+
+if(mark > 50){
+    System.out.println("Pass");
+}
+else{
+    System.out.println("Fail");
+}
+
+Switch Statement:
+
+switch(day){
+    case 1:
+        System.out.println("Monday");
+        break;
+}
+
+Loops in Java
+
+1. for Loop
+
+for(int i=0; i<5; i++){
+    System.out.println(i);
+}
+
+2. while Loop
+
+while(i < 5){
+    i++;
+}
+
+3. do-while Loop
+
+do{
+    i++;
+}while(i < 5);
+
+Arrays
+
+Arrays store multiple values of same type.
+
+Example:
+
+int[] nums = {1,2,3,4};
+
+Object-Oriented Programming (OOP)
+
+Main OOP Concepts:
+
+1. Class
+Blueprint for objects.
+
+2. Object
+Instance of class.
+
+3. Inheritance
+One class acquires properties of another.
+
+4. Polymorphism
+Methods behave differently based on objects.
+
+5. Encapsulation
+Wrapping data and methods together.
+
+6. Abstraction
+Showing only essential features.
+
+Class and Object Example
+
+class Student {
+
+    String name;
+
+    void display(){
+        System.out.println(name);
+    }
+}
+
+public class Main {
+
+    public static void main(String[] args){
+
+        Student s = new Student();
+
+        s.name = "Neha";
+
+        s.display();
+    }
+}
+
+Inheritance Example
+
+class Animal{
+    void sound(){
+        System.out.println("Animal sound");
+    }
+}
+
+class Dog extends Animal{
+    void bark(){
+        System.out.println("Bark");
+    }
+}
+
+Polymorphism
+
+Method Overloading:
+Same method name with different parameters.
+
+Method Overriding:
+Subclass provides specific implementation.
+
+Constructors
+
+Constructors initialize objects.
+
+Example:
+
+class Student{
+
+    Student(){
+        System.out.println("Constructor called");
+    }
+}
+
+Exception Handling
+
+Used to handle runtime errors.
+
+Keywords:
+- try
+- catch
+- finally
+- throw
+- throws
+
+Example:
+
+try{
+    int a = 10/0;
+}
+catch(Exception e){
+    System.out.println(e);
+}
+
+Strings in Java
+
+String is a sequence of characters.
+
+Example:
+
+String name = "Java";
+
+Common methods:
+- length()
+- charAt()
+- substring()
+- equals()
+
+Collections Framework
+
+Used to store and manipulate groups of objects.
+
+Popular collections:
+- ArrayList
+- LinkedList
+- HashSet
+- HashMap
+
+ArrayList Example
+
+ArrayList<String> names = new ArrayList<>();
+
+names.add("Neha");
+
+Multithreading
+
+Allows multiple tasks to run simultaneously.
+
+Example:
+
+class MyThread extends Thread{
+
+    public void run(){
+        System.out.println("Thread running");
+    }
+}
+
+Java File Handling
+
+Used to read/write files.
+
+Classes:
+- File
+- FileReader
+- FileWriter
+- BufferedReader
+
+Java Packages
+
+Packages organize related classes.
+
+Example:
+
+import java.util.Scanner;
+
+Java Interfaces
+
+Interfaces contain abstract methods.
+
+Used for abstraction and multiple inheritance.
+
+Java JDBC
+
+JDBC connects Java applications with databases.
+
+Steps:
+1. Load driver
+2. Create connection
+3. Execute query
+4. Close connection
+
+Java Frameworks
+
+Popular frameworks:
+- Spring
+- Spring Boot
+- Hibernate
+
+Spring Boot
+
+Used for backend web applications.
+
+Features:
+- REST APIs
+- Dependency Injection
+- Auto configuration
+
+Advantages of Java
+
+- Portable
+- Secure
+- Scalable
+- Large community
+- Enterprise support
+
+Disadvantages of Java
+
+- Higher memory usage
+- Slower than some languages
+- Verbose syntax
+
+Applications of Java
+
+- Android apps
+- Web applications
+- Enterprise software
+- Banking systems
+- Desktop applications
+
+Java Interview Questions
+
+1. What is JVM?
+
+2. Difference between JDK, JRE, and JVM.
+
+3. Explain OOP concepts.
+
+4. What is inheritance?
+
+5. Difference between overloading and overriding.
+
+6. What is encapsulation?
+
+7. Explain exception handling.
+
+8. Difference between ArrayList and LinkedList.
+
+9. What is multithreading?
+
+10. What is Spring Boot?
+
+Mini Project Ideas
+
+1. Student Management System
+2. Banking Application
+3. Library Management System
+4. Chat Application
+5. Employee Payroll System
+6. Online Quiz System
+
+Popular Java Tools
+
+- IntelliJ IDEA
+- Eclipse
+- NetBeans
+- Maven
+- Gradle
+
+Future of Java
+
+Java remains one of the most popular languages for:
+- Enterprise applications
+- Cloud systems
+- Backend development
+- Android development
+
+Java developers are highly demanded worldwide.
